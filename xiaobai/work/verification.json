@@ -1,0 +1,78 @@
+{
+  "runtimeErrors": [],
+  "verified": [
+    "drag rotation",
+    "zoom",
+    "auto rotation",
+    "clay toggle",
+    "photo switch",
+    "five view presets",
+    "GLB download",
+    "offline file load and photo switching"
+  ],
+  "views": [
+    {
+      "name": "车头",
+      "state": {
+        "theta": -1.5663368514204268,
+        "phi": 1.4882050313887973,
+        "dist": 5.914958071760021,
+        "auto": false,
+        "clay": false,
+        "parts": 276
+      }
+    },
+    {
+      "name": "车尾",
+      "state": {
+        "theta": 1.5499333582512962,
+        "phi": 1.4899909679058099,
+        "dist": 5.900075267451586,
+        "auto": false,
+        "clay": false,
+        "parts": 276
+      }
+    },
+    {
+      "name": "侧面",
+      "state": {
+        "theta": 0.01033772380428345,
+        "phi": 1.4800664348703807,
+        "dist": 7.98603951176192,
+        "auto": false,
+        "clay": false,
+        "parts": 276
+      }
+    },
+    {
+      "name": "俯视",
+      "state": {
+        "theta": 0.00005201834423771594,
+        "phi": 0.06944053958186132,
+        "dist": 7.99992975228429,
+        "auto": false,
+        "clay": false,
+        "parts": 276
+      }
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    }
+  ],
+  "glbBytes": 12972868
+}
